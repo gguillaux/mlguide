@@ -53,7 +53,7 @@ See **[Quant Finance & ML — Books](finance-ml.md#books)** for 7 curated books 
 - ***Big Data: A Revolution That Will Transform How We Live, Work and Think*** — Broad perspective on data-driven transformation. [Amazon](https://www.amazon.com/dp/1848547900/) `EN`
 - ***Data Science for Business*** — Fundamental data-analytic thinking for practitioners and leaders. [Amazon](https://www.amazon.com/dp/B00E6EQ3X4/) `EN`
 - ***How to Create a Mind*** — Thought-provoking exploration of hierarchical pattern recognition and intelligence. [Amazon](https://www.amazon.com/dp/B007V65UUG/) `EN`
-- ***Prediction Machines: The Simple Economics of Artificial Intelligence*** — Framing AI through the economics of falling prediction costs. [Amazon](https://www.amazon.com/dp/B075GXJPFS/) `EN`
+- ***Prediction Machines: The Simple Economics of Artificial Intelligence*** — Framing AI through the economics of falling prediction costs. [Amazon](https://www.amazon.com/dp/1633695670/) `EN`
 - ***Superintelligence: Paths, Dangers, Strategies*** — Foundational discussion of long-term AI alignment and risk. [Amazon](https://www.amazon.com/dp/0199678111/) `EN`
 - ***The Art of Data Science*** — Practical guide to the iterative data analysis workflow (Roger Peng). [Amazon](https://www.amazon.com/dp/1365061469/) `EN`
 - ***The Book of Why: The New Science of Cause and Effect*** — Accessible introduction to causal inference (Judea Pearl). [Amazon](https://www.amazon.com/dp/046509760X/) `EN`
@@ -84,7 +84,7 @@ See **[Quant Finance & ML — Books](finance-ml.md#books)** for 7 curated books 
 
 - ***An Introduction to Statistical Learning (ISLR 2nd Ed. & ISLP Python Companion)*** — Premier accessible statistical learning textbook with free PDFs and video lectures. [Official Site (PDF + Code)](https://www.statlearning.com/) · [Amazon (1st Ed.)](https://www.amazon.com/dp/1461471370/) · [Videos](https://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of-expert-videos/) `Free` `EN`
 - ***Deep Learning with R*** — Companion to *Deep Learning with Python* using R and Keras. [Amazon](https://www.amazon.com/dp/161729554X/) `EN`
-- ***R for Data Science*** — Transforming, visualizing, and modeling data with the Tidyverse. [Amazon](https://www.amazon.com/dp/B01NAJAEN5/) `EN`
+- ***R for Data Science*** — Transforming, visualizing, and modeling data with the Tidyverse. [Free Web (2nd Ed.)](https://r4ds.hadley.nz/) · [Amazon (2nd Ed.)](https://www.amazon.com/dp/1492097403/) `EN`
 
 ### C#
 
@@ -140,11 +140,11 @@ See **[Quant Finance & ML — Books](finance-ml.md#books)** for 7 curated books 
 
 ### Audio & Signal Processing
 
-- **[*(2015) librosa: Audio and Music Signal Analysis in Python*](https://conference.scipy.org/proceedings/scipy2015/pdfs/brian_mcfee.pdf)** — Design paper for the widely used Python audio analysis library.
+- **[*(2015) librosa: Audio and Music Signal Analysis in Python*](https://proceedings.scipy.org/articles/Majora-7b98e3ed-003)** — Design paper for the widely used Python audio analysis library.
 
 ### Time Series
 
-- **[*(2019) sktime: A Unified Interface for Machine Learning with Time Series*](https://learningsys.org/neurips19/assets/papers/sktime_ml_systems_neurips2019.pdf)** — Unified Python framework design for time-series ML tasks.
+- **[*(2019) sktime: A Unified Interface for Machine Learning with Time Series*](https://arxiv.org/abs/1909.07872)** — Unified Python framework design for time-series ML tasks.
 
 ### Quantitative Finance
 

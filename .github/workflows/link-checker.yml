@@ -31,7 +31,7 @@ jobs:
           args: >-
             --cache
             --max-retries 3
-            --accept 200,204,206,403,429
+            --accept 200,202,204,206,403,429
             --exclude 'https://twitter\.com/'
             './**/*.md'
           fail: true

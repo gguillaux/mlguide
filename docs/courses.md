@@ -75,11 +75,10 @@ Curated online courses, hands-on MOOCs, graduate programs, and certifications ac
 #### Specializations
 
 - **[Deep Learning Specialization](https://www.coursera.org/specializations/deep-learning)** — Five-course deep learning foundation by DeepLearning.AI. `Paid` `EN`
+- **[Google Cloud - Machine Learning on GCP Specialization](https://www.coursera.org/specializations/gcp-data-machine-learning)** — Production data and ML pipelines on Google Cloud Platform. `Paid` `EN`
 - **[HSE - Advanced Machine Learning Specialization](https://www.coursera.org/specializations/aml)** — Advanced ML, Kaggle competition tips, RL, and Bayesian methods. `Paid` `EN`
 - **[Machine Learning for Trading Specialization](https://www.coursera.org/specializations/machine-learning-trading)** — Quantitative trading strategies powered by ML (Google Cloud / NYIF). `Paid` `EN`
-- **[Machine Learning with TensorFlow on GCP Specialization](https://www.coursera.org/specializations/machine-learning-tensorflow-gcp)** — Production ML pipelines on Google Cloud Platform. `Paid` `EN`
 - **[Mathematics for Machine Learning Specialization](https://www.coursera.org/specializations/mathematics-machine-learning)** — Linear algebra, multivariate calculus, and PCA for ML. `Paid` `EN`
-- **[UAB - Big Data: Introducción al uso práctico de datos masivos](https://www.coursera.org/specializations/big-data-introduccion)** — Practical introduction to Big Data in Spanish. `Paid` `ES`
 
 ### edX
 
@@ -89,7 +88,7 @@ Curated online courses, hands-on MOOCs, graduate programs, and certifications ac
 
 ## MBA / Masters / PhD
 
-- **[FIAP - MBA em Inteligência Artificial e Machine Learning](https://www.fiap.com.br/mba/mba-em-artificial-intelligence-e-machine-learning/)** — Industry-oriented Brazilian MBA program. `Paid` `PT-BR`
+- **[FIAP - MBA em Inteligência Artificial e Machine Learning](https://www.fiap.com.br/mba/)** — Industry-oriented Brazilian MBA programs catalog. `Paid` `PT-BR`
 - **[Oxford - DPhil in Social Data Science](https://www.oii.ox.ac.uk/study/dphil-in-social-data-science/)** — Doctoral program at the Oxford Internet Institute. `Paid` `EN`
 - **[University of Texas at Austin - Master in Data Science](https://www.edx.org/masters/online-master-data-science-utaustinx)** — Online MS in Data Science via edX. `Paid` `EN`
 - **[USP São Carlos - MBA em Ciência de Dados](https://cemeai.icmc.usp.br/MBA/)** — Data science MBA from University of São Paulo (ICMC/CeMEAI). `Paid` `PT-BR`
@@ -119,5 +118,6 @@ Curated online courses, hands-on MOOCs, graduate programs, and certifications ac
 - **Microsoft AI School** (`aischool.microsoft.com`) — Consolidated into [Microsoft Learn](https://learn.microsoft.com/en-us/training/).
 - **Azure Data Analyst Associate** (`docs.microsoft.com/en-us/learn/certifications/data-analyst-associate`) — Replaced by Power BI / Fabric Data Analyst tracks on [Microsoft Credentials](https://learn.microsoft.com/en-us/credentials/).
 - **FourthBrain - ML Ops / ML Engineer** (`fourthbrain.ai`) — External bootcamp program previously listed under Coursera.
+- **UAB - Big Data: Introducción al uso práctico de datos masivos** (`coursera.org/specializations/big-data-introduccion`) — Former Spanish Coursera specialization (`404`).
 
 </details>

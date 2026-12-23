@@ -91,4 +91,4 @@ For quants, traders, and data scientists applying machine learning to markets, r
 1. **Tooling & Data Foundations**: *Python for Finance* and *Derivatives Analytics with Python*.
 2. **Core Financial ML & Risk**: *Advances in Financial Machine Learning*, *Machine Learning for Asset Managers*, and *Quantitative Risk Management*.
 3. **Execution & Research Literature**: *Reinforcement Learning for Optimized Trade Execution*, *Optimal Execution and Block Trade Pricing*, and *Microstructure in the Machine Age*.
-4. **Formal Programs & Communities**: [WorldQuant MScFE](https://wqu.org/programs/mscfe), [CQF](https://www.cqf.com/), [Thalesians](https://thalesians.com/), [Man AHL Technology](https://www.ahl.com/technology), and [AQR - The Curious Investor](https://open.spotify.com/show/1xN5mg9TuhyZ5oYi68bgY5).
+4. **Formal Programs & Communities**: [WorldQuant MScFE](https://wqu.org/programs/mscfe), [CQF](https://www.cqf.com/), [Thalesians](https://thalesians.com/), [Man AHL Technology](https://www.man.com/technology), and [AQR - The Curious Investor](https://open.spotify.com/show/1xN5mg9TuhyZ5oYi68bgY5).

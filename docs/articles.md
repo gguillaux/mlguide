@@ -50,10 +50,9 @@ Essential essays, architectural blueprints, and practitioner field guides coveri
 - **[Four Ways Data Science Goes Wrong and How Test-Driven Data Analysis Can Help](https://www.predictiveanalyticsworld.com/machinelearningtimes/four-ways-data-science-goes-wrong-and-how-test-driven-data-analysis-can-help/6947/)** — Applying test-driven principles to avoid silent data bugs. `EN`
 - **[HBR - Data Scientist: The Sexiest Job of the 21st Century](https://hbr.org/2012/10/data-scientist-the-sexiest-job-of-the-21st-century)** — Historic 2012 essay defining the modern data scientist role. `EN`
 - **[HBR - What Great Data Analysts Do — and Why Every Organization Needs Them](https://hbr.org/2018/12/what-great-data-analysts-do-and-why-every-organization-needs-them)** — Case for disciplined exploratory analysis and decision support. `EN`
-- **[How to Build a Machine Learning Project in Elixir](https://dzone.com/articles/how-to-build-a-machine-learning-project-in-elixir)** — Exploring ML workflows within the Elixir ecosystem. `EN`
-- **[Introducing Ludwig, a Code-Free Deep Learning Toolbox](https://eng.uber.com/introducing-ludwig/)** — Uber Engineering overview of declarative deep learning pipelines. `EN`
-- **[Introducing Neuropod, Uber ATG's Open Source Deep Learning Inference Engine](https://eng.uber.com/introducing-neuropod/)** — Multi-framework inference engine design overview. `EN`
-- **[Meet Kedro, McKinsey's First Open-Source Software Tool](https://www.mckinsey.com/about-us/new-at-mckinsey-blog/meet-kedro-mckinseys-first-open-source-software-tool)** — Software engineering principles for reproducible data pipelines. `EN`
+- **[Ludwig (Uber Open-Source Repo)](https://github.com/ludwig-ai/ludwig)** — Declarative, low-code deep learning framework originally built at Uber. `EN`
+- **[Neuropod (Uber ATG Inference Engine)](https://github.com/uber/neuropod)** — Multi-framework deep learning inference engine repository. `EN`
+- **[Kedro — McKinsey's Open-Source Data Science Framework](https://kedro.org/)** — Software engineering principles for reproducible data pipelines. `EN`
 - **[Open-Sourcing Polynote: An IDE-Inspired Polyglot Notebook](https://netflixtechblog.com/open-sourcing-polynote-an-ide-inspired-polyglot-notebook-7f929d3f447)** — Netflix Tech Blog on reproducible Scala/Python notebooks. `EN`
 - **[Tech Skills of Tomorrow: Machine Learning](https://www.pluralsight.com/blog/machine-learning/tech-skills-tomorrow-machine-learning)** — Overview of foundational skills for ML practitioners. `EN`
 - **[Tracking Social Issues and Topics in Presidential Speeches](https://tlfvincent.github.io/2015/10/23/presidential-speech-topics/)** — Applied NLP topic modeling case study. `EN`
@@ -65,3 +64,12 @@ Essential essays, architectural blueprints, and practitioner field guides coveri
 
 - **[A melhor forma de adotar a IA](https://hbrbr.com.br/a-melhor-forma-de-adotar-a-ia/)** — Harvard Business Review Brasil guide on organizational AI adoption. `PT-BR`
 - **[Analisando dados com KNIME](https://medium.com/@datalivre/descubra-a-plataforma-de-an%C3%A1lise-de-dados-knime-8218ccbea431)** — Hands-on introduction to visual data analytics with KNIME. `PT-BR`
+
+---
+
+<details>
+<summary><strong>Historical / Archived Articles (2020–2021)</strong></summary>
+
+- **How to Build a Machine Learning Project in Elixir** (`dzone.com/articles/how-to-build-a-machine-learning-project-in-elixir`) — Removed (`410 Gone`).
+
+</details>

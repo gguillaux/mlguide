@@ -21,14 +21,12 @@ Dedicated track curating books, research papers, academic programs, certificatio
 - **[*(2006) Reinforcement Learning for Optimized Trade Execution*](https://www.seas.upenn.edu/~mkearns/papers/rlexec.pdf)** — Nevmyvaka, Feng & Kearns applying RL to real limit-order-book execution.
 - **[*(2012) Optimal Execution and Block Trade Pricing: A General Framework*](https://arxiv.org/pdf/1210.6372)** — Mathematical framework for optimal order execution and pricing.
 - **[*(2015) Volume Weighted Average Price Optimal Execution*](https://arxiv.org/pdf/1509.08503)** — Stochastic optimization approaches to VWAP execution schedules.
-- **[*(2019) AI Pioneers in Investment Management*](https://www.cfainstitute.org/-/media/documents/survey/AI-Pioneers-in-Investment-Management.ashx)** — CFA Institute survey on real-world adoption of AI/ML across asset managers.
 - **[*(2019) Microstructure in the Machine Age*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3345183)** — Overview of machine learning applications in high-frequency market microstructure.
 
 ---
 
-## Thesis & Presentations
+## Presentations
 
-- **PhD Thesis:** **[*(2014) Machine Learning Algorithms with Applications in Finance*](https://www.cs.tau.ac.il/thesis/thesis/Gofer.Eyal-PhD.pdf)** — Eyal Gofer (Tel Aviv University).
 - **Slide Deck:** **[*(2017) Machine Learning in Mathematical Finance*](https://ethz.ch/content/dam/ethz/special-interest/math/imsf-dam/documents/ETH%20Practitioner%20Seminar%20in%20Financial%20and%20Insurance%20Mathematics/talk_eth_Teichmann_151217.pdf)** — Josef Teichmann (ETH Zurich).
 
 ---
@@ -43,7 +41,17 @@ Dedicated track curating books, research papers, academic programs, certificatio
 
 ## Communities, Blogs & Podcasts
 
-- **Blogs & Labs:** **[Bloomberg AI](https://www.techatbloomberg.com/ai/)** · **[Man AHL Technology Group](https://www.ahl.com/technology)** · **[Insper - Finance Hub](https://www.financehub.community/)** (`PT-BR` / `EN`)
+- **Blogs & Labs:** **[Bloomberg AI](https://www.techatbloomberg.com/ai/)** · **[Man AHL Technology Group](https://www.man.com/technology)** · **[Insper - Finance Hub](https://www.financehub.community/)** (`PT-BR` / `EN`)
 - **GitHub:** **[Finance Hub](https://github.com/Finance-Hub)** — Open-source quantitative finance libraries and notebooks.
 - **Meetups & Talks:** **[Thalesians](https://thalesians.com/)** ([Meetup](https://www.meetup.com/thalesians/) · [YouTube](https://www.youtube.com/channel/UCre96Z3bjUBrZWppHIliRVw/videos)) — Global quant finance and AI seminar community.
 - **Podcast:** **[AQR - The Curious Investor](https://open.spotify.com/show/1xN5mg9TuhyZ5oYi68bgY5)** — Factor investing, macro research, and quantitative strategy discussions.
+
+---
+
+<details>
+<summary><strong>Historical / Archived References (2020–2021)</strong></summary>
+
+- **(2019) AI Pioneers in Investment Management** (`cfainstitute.org/-/media/documents/survey/AI-Pioneers-in-Investment-Management.ashx`) — Original PDF URL now returns `404`.
+- **(2014) Machine Learning Algorithms with Applications in Finance — Eyal Gofer** (`cs.tau.ac.il/thesis/thesis/Gofer.Eyal-PhD.pdf`) — Original Tel Aviv University PDF URL now returns `404`.
+
+</details>

@@ -29,7 +29,7 @@ High-signal practitioners, research labs, engineering blogs, newsletters, GitHub
 - **[Google AI](https://ai.google/)** — Research publications, tools, and open models from Google.
 - **[IBM Research - AI](https://www.research.ibm.com/artificial-intelligence/)** — Industrial AI research initiatives.
 - **[Insper - Finance Hub](https://www.financehub.community/)** — Quantitative finance and data science community (`PT-BR` / `EN`).
-- **[Julia Academy](https://juliaacademy.com/)** — Free courses and notebooks for the Julia scientific ecosystem.
+- **[Julia Learning Resources](https://julialang.org/learning/)** — Official tutorials, courses, and notebooks for the Julia scientific ecosystem.
 - **[Machine Learning Times](https://www.predictiveanalyticsworld.com/machinelearningtimes/)** — Practitioner articles on applied predictive analytics.
 - **[Meta AI (Facebook AI)](https://ai.meta.com/)** — Open-weights models and AI research labs.
 - **[Netflix - ML & Experimentation Platform](https://research.netflix.com/research-area/machine-learning-platform)** — Applied ML and experimentation research.
@@ -67,9 +67,8 @@ High-signal practitioners, research labs, engineering blogs, newsletters, GitHub
 - **[Google Research Blog](https://research.google/blog/)** — Applied ML and systems research publications.
 - **[IBM Research Blog](https://www.ibm.com/blogs/research/)** — Enterprise AI and computing research updates.
 - **[KNIME Blog](https://www.knime.com/blog)** — Visual analytics workflows and community tutorials.
-- **[Man AHL Technology](https://www.ahl.com/technology)** — Engineering and quant research notes from Man AHL.
+- **[Man AHL Technology](https://www.man.com/technology)** — Engineering and quant research notes from Man AHL.
 - **[Meta AI Blog](https://ai.meta.com/blog/)** — Open models, research releases, and systems engineering.
-- **[Neptune AI Blog](https://neptune.ai/blog)** — Practical guides on MLOps, experiment tracking, and LLM evaluation.
 - **[NVIDIA Developer Blog](https://devblogs.nvidia.com/)** — GPU optimization, CUDA, Triton, and inference engineering.
 - **[OpenAI News & Blog](https://openai.com/news/)** — Model launches, research papers, and safety notes.
 - **[Orange Blog](https://orange.biolab.si/blog/)** — Tips and tutorials for the Orange data mining toolkit.
@@ -141,6 +140,7 @@ High-signal practitioners, research labs, engineering blogs, newsletters, GitHub
 <summary><strong>Historical / Archived Organizations (2020–2021)</strong></summary>
 
 - **Algorithmia** (`algorithmia.com/blog`) — ML deployment platform acquired by DataRobot in 2021.
+- **Neptune AI Blog** (`neptune.ai/blog`) — Practical guides on MLOps, experiment tracking, and LLM evaluation (TLS certificate mismatch observed during CI check).
 - **Oxford - Future of Humanity Institute (FHI)** (`fhi.ox.ac.uk`) — Research institute closed in 2024.
 
 </details>
