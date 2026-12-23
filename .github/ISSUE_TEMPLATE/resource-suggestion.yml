@@ -1,0 +1,67 @@
+name: Resource Suggestion
+description: Suggest a new course, article, book, paper, tool, or community for ML Guide.
+title: "[Resource]: "
+labels: ["enhancement", "resource"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Target Page / Category
+      options:
+        - docs/courses.md
+        - docs/articles.md
+        - docs/books-and-papers.md
+        - docs/tools-and-libraries.md
+        - docs/finance-ml.md
+        - docs/communities.md
+        - docs/learning-paths.md
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Resource Title
+      placeholder: "e.g. CS336: Language Modeling from Scratch"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Canonical HTTPS URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 1-Line Summary
+      description: Briefly explain what this resource teaches and why it belongs in ML Guide.
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options:
+        - Beginner
+        - Intermediate
+        - Advanced
+        - All Levels
+        - N/A
+  - type: dropdown
+    id: cost
+    attributes:
+      label: Cost
+      options:
+        - Free
+        - Free audit / Paid
+        - Paid
+        - Open Source
+        - N/A
+  - type: input
+    id: lang
+    attributes:
+      label: Language
+      placeholder: EN / PT-BR / ES / FR
+    validations:
+      required: true

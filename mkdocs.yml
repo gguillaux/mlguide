@@ -1,0 +1,56 @@
+site_name: ML Guide
+site_description: A curated, multi-language knowledge hub for Machine Learning, LLMs, and Vibe / Agentic Coding.
+repo_name: gguillaux/mlguide
+repo_url: https://github.com/gguillaux/mlguide
+edit_uri: edit/master/docs/
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Home: index.md
+  - Learning Paths: learning-paths.md
+  - Courses: courses.md
+  - Articles & Field Guides: articles.md
+  - Books & Papers: books-and-papers.md
+  - Tools & Libraries: tools-and-libraries.md
+  - Quant Finance & ML: finance-ml.md
+  - Communities & Media: communities.md
