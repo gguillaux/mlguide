@@ -42,7 +42,7 @@ Annotated books (spanning LLMs, AI engineering, classical ML, statistics, and mu
 
 ### Quantitative Finance
 
-See **[Quant Finance & ML — Books](finance-ml.md#books)** for classical quant texts (*Hull*, *Shreve*, *Grinold & Kahn*, *Quantitative Risk Management*) alongside financial ML books (*Advances in Financial Machine Learning*, *Machine Learning for Asset Managers*, *Python for Finance*).
+See **[Quant Finance & ML — Books](finance-ml.md#books)** for classical quant texts (*Hull*, *Shreve*, *Grinold & Kahn*, *Quantitative Risk Management*), XVA & AAD bibles (*Gregory*, *Green*, *Brigo*, *Savine*, *Griewank & Walther*), and financial ML books (*Advances in Financial Machine Learning*, *Machine Learning for Asset Managers*, *Python for Finance*).
 
 ---
 
@@ -194,7 +194,7 @@ See **[Quant Finance & ML — Books](finance-ml.md#books)** for classical quant 
 
 ### Quantitative Finance
 
-See **[Quant Finance & ML — Research Papers](finance-ml.md#research-papers)** for consecrated classical papers (Markowitz, CAPM, Black-Scholes, Black-Litterman, Fama-French, Heston, Coherent Risk), execution/microstructure papers (Almgren-Chriss, Avellaneda-Stoikov, OFI), financial ML/backtesting papers (PBO, DSR, HRP, Deep Hedging, Gu-Kelly-Xiu), and Bachelier's 1900 thesis.
+See **[Quant Finance & ML — Research Papers](finance-ml.md#research-papers)** for consecrated classical papers (Markowitz, CAPM, Black-Scholes, Black-Litterman, Fama-French, Heston, Coherent Risk), execution/microstructure papers (Almgren-Chriss, Avellaneda-Stoikov, OFI), financial ML/backtesting papers (PBO, DSR, HRP, Deep Hedging, Gu-Kelly-Xiu), XVA (Piterbarg, Burgard-Kjaer, Pallavicini-Brigo, Green-Kenyon, Andersen-Duffie-Song), AAD (Giles & Glasserman, Capriotti, Fries), and Bachelier's 1900 thesis.
 
 ### Paper Discovery Hubs
 

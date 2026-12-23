@@ -1,6 +1,6 @@
 # 📈 Quantitative Finance & ML
 
-Dedicated track curating consecrated classical papers (including Markowitz Mean-Variance / Efficient Frontier, CAPM, Black-Scholes, Kelly, and Black-Litterman), market microstructure and optimal execution research, financial ML and backtesting literature, landmark theses and university lecture notes, essential books, major quant certifications, and official quant docs, datasets, and libraries.
+Dedicated track curating consecrated classical papers (including Markowitz Mean-Variance / Efficient Frontier, CAPM, Black-Scholes, Kelly, and Black-Litterman), market microstructure and optimal execution research, financial ML and backtesting literature, **XVA (CVA, DVA, FVA, KVA, MVA)**, **Adjoint Algorithmic Differentiation (AAD)**, landmark theses and university lecture notes, essential books, major quant certifications, and official quant docs, datasets, and libraries.
 
 ---
 
@@ -48,6 +48,31 @@ Dedicated track curating consecrated classical papers (including Markowitz Mean-
 | 2023 | **[BloombergGPT: A Large Language Model for Finance](https://arxiv.org/abs/2303.17564)** | Wu et al. | Domain-specific 50B financial LLM pretraining and financial NLP benchmarks. |
 | 2024 | **[The Virtue of Complexity in Return Prediction](https://www.nber.org/papers/w30217)** | Kelly, Malamud & Zhou | Theoretical and empirical analysis of high-dimensional return prediction models. |
 
+### XVA & Counterparty Credit Risk (CVA, DVA, FVA, KVA, MVA)
+
+| Year | Paper | Authors | Key Contribution |
+| :---: | :--- | :--- | :--- |
+| 2010 | **[Funding Beyond Discounting (SSRN Reference)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2727299)** | Vladimir Piterbarg | Launched post-crisis OIS/CSA collateralized discounting and FVA theory (see also Brigo et al.'s [self-financing analysis](https://arxiv.org/abs/1207.2316)). |
+| 2011 | **[Partial Differential Equation Representations of Derivatives with Counterparty Risk and Funding Costs](https://ssrn.com/abstract=1605307)** | Christoph Burgard & Mats Kjaer | Derived semi-replication PDEs unifying CVA, DVA, and FVA under counterparty default. |
+| 2012 | **[Funding, Collateral and Hedging](https://arxiv.org/abs/1210.3811)** | Pallavicini, Perini & Brigo | Formulated the recursive nonlinear valuation equation (PDE/FBSDE) proving XVA terms are non-additive. |
+| 2013 | **[Funding Costs, Funding Strategies](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2027195)** | Christoph Burgard & Mats Kjaer | Showed how bank funding strategies and bond replication determine FVA and balance-sheet P&L. |
+| 2014 | **[KVA: Capital Valuation Adjustment](https://arxiv.org/abs/1405.0515)** | Andrew Green, Chris Kenyon & Ian Dennis | Formalized pricing Basel III regulatory capital costs directly into derivatives via KVA. |
+| 2014 | **[MVA: Initial Margin Valuation Adjustment by Replication and Regression](https://arxiv.org/abs/1405.0508)** | Andrew Green & Chris Kenyon | Quantified the funding cost of posting mandatory initial margin (IM) via regression/replication. |
+| 2016 | **[Capital Valuation Adjustment and Funding Valuation Adjustment](https://arxiv.org/abs/1603.03012)** | Albanese, Caenazzo & Crépey | Unified bilateral portfolio framework connecting FVA, MVA, and KVA under balance-sheet constraints. |
+| 2019 | **[Funding Value Adjustments](https://www.nber.org/papers/w23680)** | Leif Andersen, Darrell Duffie & Yang Song | Landmark *Journal of Finance* corporate-finance analysis resolving the FVA shareholder vs. creditor debate. |
+| 2020 | **[Deep xVA Solver: A Neural Network-Based Counterparty Credit Risk Management Framework](https://arxiv.org/abs/2005.02633)** | Gnoatto, Picarelli & Reisinger | Applies deep BSDE solvers to high-dimensional nonlinear XVA valuation and hedging. |
+
+### Adjoint Algorithmic Differentiation (AAD) & Fast Greeks
+
+| Year | Paper | Authors | Key Contribution |
+| :---: | :--- | :--- | :--- |
+| 2006 | **[Smoking Adjoints: Fast Evaluation of Greeks in Monte Carlo Calculations](https://people.maths.ox.ac.uk/gilesm/files/NA-05-15.pdf)** | Mike B. Giles & Paul Glasserman | Foundational paper introducing reverse-mode AAD to finance for `O(1)` Monte Carlo Greeks regardless of parameter count. |
+| 2011 | **[Fast Greeks by Algorithmic Differentiation](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1619626)** | Luca Capriotti | Systematic framework applying operator-overloading AAD to derivatives pricing and risk engines. |
+| 2011 | **[Real-Time Counterparty Credit Risk Management in Monte Carlo](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1811341)** | Capriotti, Lee & Peacock | Combines AAD with Monte Carlo CVA to compute full portfolio counterparty risk Greeks in real time. |
+| 2012 | **[Algorithmic Differentiation: Adjoint Greeks Made Easy](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1890903)** | Luca Capriotti & Mike Giles | Practitioner guide to checkpointing, memory-vs-speed trade-offs, and production AAD implementation. |
+| 2017 | **[Automatic Backward Differentiation for American Monte-Carlo Algorithms](https://arxiv.org/abs/1707.04942)** | Christian Fries | Solves AAD through conditional expectations / least-squares regression for callable products and XVA exposure. |
+| 2018 | **[Automatic Differentiation in Machine Learning: A Survey](https://arxiv.org/abs/1502.05767)** | Baydin, Pearlmutter, Radul & Siskind | Comprehensive mathematical survey unifying reverse-mode AAD in scientific computing with deep learning backpropagation. |
+
 ---
 
 ## Landmark Theses, Lecture Notes & Open Courseware
@@ -80,6 +105,17 @@ Dedicated track curating consecrated classical papers (including Markowitz Mean-
 - ***Machine Learning for Asset Managers*** — Portfolio construction, denoising covariance matrices, and clustering techniques (López de Prado). [Amazon](https://www.amazon.com/dp/B08461XP7R/) `EN`
 - ***Machine Learning in Finance: From Theory to Practice*** — Bridging reinforcement learning, neural networks, and stochastic control for finance. [Amazon](https://www.amazon.com/dp/3030410676/) `EN`
 - ***Python for Finance: Mastering Data-Driven Finance*** — Classic guide to scientific Python for financial modeling (Yves Hilpisch). [Amazon](https://www.amazon.com/dp/B07L8NMW2P/) `EN`
+
+### XVA, Counterparty Credit Risk & AAD
+
+- ***Counterparty Credit Risk, Collateral and Funding*** — Rigorous multi-asset-class mathematical treatment of CCR, CSA collateral, and nonlinear XVA valuation (Brigo, Morini & Pallavicini). [Wiley](https://www.wiley.com/en-us/Counterparty+Credit+Risk%2C+Collateral+and+Funding%3A+With+Pricing+Cases+For+All+Asset+Classes-p-9780470748466) `EN`
+- ***Counterparty Risk and Funding: A Tale of Two Puzzles*** — Advanced BSDE and martingale formulation of counterparty risk and funding (Crépey, Bielecki & Brigo). [Routledge](https://www.routledge.com/Counterparty-Risk-and-Funding-A-Tale-of-Two-Puzzles/Crepey-Bielecki-Brigo/p/book/9780367740061) `EN`
+- ***Evaluating Derivatives: Principles and Techniques of Algorithmic Differentiation (2nd Ed.)*** — The mathematical bible of forward/reverse-mode AD, checkpointing, and complexity bounds (Griewank & Walther). [SIAM](https://epubs.siam.org/doi/book/10.1137/1.9780898718645) `EN`
+- ***Modern Computational Finance: AAD and Parallel Simulations*** — Definitive C++ practitioner guide to production AAD, tape design, checkpointing, and parallel Monte Carlo (Antoine Savine). [Wiley](https://www.wiley.com/en-us/Modern+Computational+Finance%3A+AAD+and+Parallel+Simulations-p-9781119539452) · [GitHub (`CompFinance`)](https://github.com/asavine/CompFinance) `EN`
+- ***The Art of Differentiating Computer Programs: An Introduction to Algorithmic Differentiation*** — Practical compiler and software-engineering guide to AD/AAD implementation (Uwe Naumann). [SIAM](https://epubs.siam.org/doi/book/10.1137/1.9781611972078) `EN`
+- ***The xVA Challenge: A Valuation Adjustment Framework for Modern Derivatives Markets (5th Ed.)*** — Standard practitioner bible covering CVA, DVA, FVA, MVA, KVA, SIMM, and central clearing (Jon Gregory). [Wiley](https://www.wiley.com/en-us/The+xVA+Challenge%3A+A+Valuation+Adjustment+Framework+for+Modern+Derivatives+Markets%2C+5th+Edition-p-9781394354450) `EN`
+- ***XVA: Credit, Funding and Capital Valuation Adjustments*** — Practitioner deep dive into pricing, replication, hedging, and capital allocation across the XVA stack (Andrew Green). [Wiley](https://www.wiley.com/en-us/XVA%3A+Credit%2C+Funding+and+Capital+Valuation+Adjustments-p-9781118556788) `EN`
+- ***XVA Desks — A New Era for Risk Management*** — Desk-level architecture, governance, and risk management for XVA books (Ignacio Ruiz). [Springer](https://link.springer.com/book/10.1057/9781137448163) `EN`
 
 ---
 
@@ -115,6 +151,14 @@ Dedicated track curating consecrated classical papers (including Markowitz Mean-
 - **[QuantConnect / LEAN Docs](https://www.quantconnect.com/docs/)** — Algorithmic trading engine documentation and quantitative research guides.
 - **[QuantLib](https://www.quantlib.org/)** — Industry-standard C++/Python library for derivatives pricing, yield curves, and risk.
 - **[Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib)** — Portfolio optimization (mean-variance, CVaR, HRP, HERC, factor models).
+
+### XVA & AAD Engines / Libraries
+
+- **[Adept](https://github.com/rjhogan/Adept-2)** — Fast C++ expression-template reverse-mode automatic differentiation library.
+- **[CppAD](https://github.com/coin-or/CppAD)** — Mature COIN-OR C++ package for forward and reverse algorithmic differentiation.
+- **[Enzyme](https://github.com/EnzymeAD/Enzyme)** — LLVM compiler-level AD/AAD engine differentiating compiled C/C++/Rust/Julia code at IR level.
+- **[Open Source Risk Engine (ORE)](https://opensourcerisk.org/)** ([GitHub](https://github.com/OpenSourceRisk/Engine)) — Production-grade C++/Python risk and XVA engine (CVA, DVA, FVA, MVA, KVA, SIMM) built on QuantLib.
+- **[XAD](https://github.com/auto-differentiation/xad)** & **[QuantLib-Risks-Cpp](https://github.com/auto-differentiation/QuantLib-Risks-Cpp)** — Open-source C++/Python AAD library with native QuantLib integration for fast Greeks and XVA sensitivities.
 
 ---
 
