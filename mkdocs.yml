@@ -1,5 +1,6 @@
 site_name: ML Guide
 site_description: A curated, multi-language knowledge hub for Machine Learning, LLMs, and Vibe / Agentic Coding.
+site_url: https://gguillaux.github.io/mlguide/
 repo_name: gguillaux/mlguide
 repo_url: https://github.com/gguillaux/mlguide
 edit_uri: edit/master/docs/
@@ -27,6 +28,7 @@ theme:
     - navigation.tabs
     - navigation.sections
     - navigation.top
+    - navigation.footer
     - search.suggest
     - search.highlight
     - content.code.copy

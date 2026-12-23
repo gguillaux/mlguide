@@ -5,6 +5,7 @@
 **A curated, multi-language knowledge hub for Machine Learning, LLMs, and Vibe / Agentic Coding.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Deploy Docs](https://github.com/gguillaux/mlguide/actions/workflows/deploy-docs.yml/badge.svg)](https://github.com/gguillaux/mlguide/actions/workflows/deploy-docs.yml)
 [![Link Checker](https://github.com/gguillaux/mlguide/actions/workflows/link-checker.yml/badge.svg)](https://github.com/gguillaux/mlguide/actions/workflows/link-checker.yml)
 [![Markdown Lint](https://github.com/gguillaux/mlguide/actions/workflows/markdownlint.yml/badge.svg)](https://github.com/gguillaux/mlguide/actions/workflows/markdownlint.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
@@ -36,8 +37,8 @@ flowchart LR
 | :--- | :--- |
 | **[Learning Paths](learning-paths.md)** | Ordered roadmaps for ML Engineers, LLM/Agent Engineers, Vibe Coders → Agentic Engineers, and Quant Finance practitioners |
 | **[Courses](courses.md)** | 2024–2026 LLM, Agent, MCP, and Vibe Coding courses alongside classic ML, DL, MLOps, degrees, and certifications |
-| **[Articles & Field Guides](articles.md)** | Canonical engineering essays on agents, context engineering, evals, reasoning models, and agentic coding workflows |
-| **[Books & Papers](books-and-papers.md)** | Modern AI engineering books, multi-language ML books (Python, R, Go, Java, C#, Swift, Erlang), and landmark papers |
+| **[Articles & Field Guides](articles.md)** | Engineering essays, foundational academic articles (Sutton, Karpathy, Olah, Anthropic), evals, and agentic coding guides |
+| **[Books & Papers](books-and-papers.md)** | Modern AI engineering & multi-language ML books plus 45+ landmark papers (ML, DL, CV, LLMs, RL, agents, causal inference) |
 | **[Tools & Libraries](tools-and-libraries.md)** | Modern ML, LLM inference, agent, MCP, eval, and AI coding tools, plus cloud free tiers and archived legacy libraries |
 | **[Quant Finance & ML](finance-ml.md)** | Dedicated track for financial ML books, execution papers, thesis, degrees, certifications, and quant communities |
 | **[Communities & Media](communities.md)** | Practitioners, research labs, blogs, GitHub reference repos, meetups, podcasts, X/Twitter, and YouTube channels |

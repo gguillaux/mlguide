@@ -68,7 +68,7 @@ Curated online courses, hands-on MOOCs, graduate programs, and certifications ac
 
 - **[FIA - Introdução ao Big Data](https://www.coursera.org/learn/introducao-big-data)** — Introductory Big Data concepts in Portuguese. `Free audit` `PT-BR`
 - **[IBM - Machine Learning with Python](https://www.coursera.org/learn/machine-learning-with-python)** — Applied supervised and unsupervised ML in Python. `Free audit` `EN`
-- **[Stanford - Machine Learning (Classic)](https://www.coursera.org/learn/machine-learning)** — Original foundational course (superseded by the updated [Machine Learning Specialization](https://www.coursera.org/specializations/machine-learning-introduction)). `Free audit` `EN`
+- **[Stanford - Machine Learning (Classic)](https://www.coursera.org/learn/machine-learning)** — Original foundational course (superseded by the updated Machine Learning Specialization above). `Free audit` `EN`
 - **[USP - Introdução à Ciência da Computação com Python (Parte 1)](https://www.coursera.org/learn/ciencia-computacao-python-conceitos)** — Python CS fundamentals. `Free audit` `PT-BR`
 - **[USP - Introdução à Ciência da Computação com Python (Parte 2)](https://www.coursera.org/learn/ciencia-computacao-python-conceitos-2)** — Continuation covering data structures, recursion, and algorithms. `Free audit` `PT-BR`
 
@@ -116,7 +116,7 @@ Curated online courses, hands-on MOOCs, graduate programs, and certifications ac
 <summary><strong>Historical / Archived Programs (2020–2021)</strong></summary>
 
 - **Microsoft AI School** (`aischool.microsoft.com`) — Consolidated into [Microsoft Learn](https://learn.microsoft.com/en-us/training/).
-- **Azure Data Analyst Associate** (`docs.microsoft.com/en-us/learn/certifications/data-analyst-associate`) — Replaced by Power BI / Fabric Data Analyst tracks on [Microsoft Credentials](https://learn.microsoft.com/en-us/credentials/).
+- **Azure Data Analyst Associate** (`docs.microsoft.com/en-us/learn/certifications/data-analyst-associate`) — Replaced by Power BI / Fabric Data Analyst tracks on Microsoft Credentials above.
 - **FourthBrain - ML Ops / ML Engineer** (`fourthbrain.ai`) — External bootcamp program previously listed under Coursera.
 - **UAB - Big Data: Introducción al uso práctico de datos masivos** (`coursera.org/specializations/big-data-introduccion`) — Former Spanish Coursera specialization (`404`).
 

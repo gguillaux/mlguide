@@ -36,7 +36,9 @@ Modern ecosystem directory spanning LLMs, agents, MCP, evals, vibe/agentic codin
 | **Cursor** | AI-native IDE with multi-file editing, codebase indexing, and agent mode | [cursor.com](https://cursor.com) |
 | **Windsurf** | Agentic AI code editor with deep workspace context | [windsurf.com](https://windsurf.com) |
 | **Aider** | Open-source terminal pair-programmer that edits local git repositories | [aider.chat](https://aider.chat) |
+| **Gemini CLI** | Open-source Google terminal coding agent with workspace, tool, and MCP support | [github.com/google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) |
 | **GitHub Copilot** | Widely adopted IDE autocomplete, chat, and coding agent integrated with GitHub | [github.com/features/copilot](https://github.com/features/copilot) |
+| **OpenAI Codex CLI** | Open-source local terminal coding agent by OpenAI | [github.com/openai/codex](https://github.com/openai/codex) |
 | **Replit Agent** | Browser-based end-to-end app generation and one-click hosting (great for vibe coding) | [replit.com](https://replit.com) |
 | **v0** | Rapid UI component and full-stack Next.js prototyping from prompts | [v0.dev](https://v0.dev) |
 | **Bolt.new** | Instant in-browser full-stack web app prototyping and deployment | [bolt.new](https://bolt.new) |
@@ -63,7 +65,7 @@ Modern ecosystem directory spanning LLMs, agents, MCP, evals, vibe/agentic codin
 - **[BERT](https://github.com/google-research/bert)** — Original Google Research BERT reference repository.
 - **[Keras](https://keras.io/)** — High-level multi-backend deep learning API (JAX, PyTorch, TensorFlow).
 - **[Librosa](https://github.com/librosa/librosa)** — Audio and music signal analysis toolkit.
-- **[Ludwig](https://github.com/uber/ludwig)** — Declarative, low-code deep learning framework.
+- **[Ludwig](https://github.com/ludwig-ai/ludwig)** — Declarative, low-code deep learning framework.
 - **[Magenta](https://magenta.tensorflow.org/)** — Research tools exploring ML for music and art generation.
 - **[OpenCV](https://opencv.org/)** — Computer vision and image processing library.
 - **[Orange](https://orange.biolab.si/)** — Open-source visual programming toolkit for data mining and ML.
