@@ -115,7 +115,7 @@ Dedicated track curating consecrated classical papers (including Markowitz Mean-
 - ***The Art of Differentiating Computer Programs: An Introduction to Algorithmic Differentiation*** — Practical compiler and software-engineering guide to AD/AAD implementation (Uwe Naumann). [SIAM](https://epubs.siam.org/doi/book/10.1137/1.9781611972078) `EN`
 - ***The xVA Challenge: A Valuation Adjustment Framework for Modern Derivatives Markets (5th Ed.)*** — Standard practitioner bible covering CVA, DVA, FVA, MVA, KVA, SIMM, and central clearing (Jon Gregory). [Wiley](https://www.wiley.com/en-us/The+xVA+Challenge%3A+A+Valuation+Adjustment+Framework+for+Modern+Derivatives+Markets%2C+5th+Edition-p-9781394354450) `EN`
 - ***XVA: Credit, Funding and Capital Valuation Adjustments*** — Practitioner deep dive into pricing, replication, hedging, and capital allocation across the XVA stack (Andrew Green). [Wiley](https://www.wiley.com/en-us/XVA%3A+Credit%2C+Funding+and+Capital+Valuation+Adjustments-p-9781118556788) `EN`
-- ***XVA Desks — A New Era for Risk Management*** — Desk-level architecture, governance, and risk management for XVA books (Ignacio Ruiz). [Springer](https://link.springer.com/book/10.1057/9781137448163) `EN`
+- ***XVA Desks — A New Era for Risk Management*** — Desk-level architecture, governance, and risk management for XVA books (Ignacio Ruiz). [Amazon](https://www.amazon.com/dp/1137448199/) `EN`
 
 ---
 
