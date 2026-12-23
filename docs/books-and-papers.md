@@ -42,7 +42,7 @@ Annotated books (spanning LLMs, AI engineering, classical ML, statistics, and mu
 
 ### Quantitative Finance
 
-See **[Quant Finance & ML — Books](finance-ml.md#books)** for 7 curated books including *Advances in Financial Machine Learning*, *Machine Learning for Asset Managers*, and *Quantitative Risk Management*.
+See **[Quant Finance & ML — Books](finance-ml.md#books)** for classical quant texts (*Hull*, *Shreve*, *Grinold & Kahn*, *Quantitative Risk Management*) alongside financial ML books (*Advances in Financial Machine Learning*, *Machine Learning for Asset Managers*, *Python for Finance*).
 
 ---
 
@@ -148,4 +148,4 @@ See **[Quant Finance & ML — Books](finance-ml.md#books)** for 7 curated books 
 
 ### Quantitative Finance
 
-See **[Quant Finance & ML — Papers & Thesis](finance-ml.md#research-papers)** for 5 execution/market-microstructure papers, a PhD thesis, and ETH lecture slides.
+See **[Quant Finance & ML — Research Papers](finance-ml.md#research-papers)** for consecrated classical papers (Markowitz, CAPM, Black-Scholes, Black-Litterman, Fama-French, Heston, Coherent Risk), execution/microstructure papers (Almgren-Chriss, Avellaneda-Stoikov, OFI), financial ML/backtesting papers (PBO, DSR, HRP, Deep Hedging, Gu-Kelly-Xiu), and Bachelier's 1900 thesis.

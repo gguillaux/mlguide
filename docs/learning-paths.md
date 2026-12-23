@@ -86,9 +86,9 @@ For builders shipping faster with AI coding agents — starting from rapid proto
 
 ## Path 4: Quantitative Finance & ML Practitioner
 
-For quants, traders, and data scientists applying machine learning to markets, risk, and execution. Full details live in **[Quant Finance & ML](finance-ml.md)**.
+For quants, traders, and data scientists applying mathematics, statistics, and machine learning to portfolios, derivatives, execution, and risk. Full details live in **[Quant Finance & ML](finance-ml.md)**.
 
-1. **Tooling & Data Foundations**: *Python for Finance* and *Derivatives Analytics with Python*.
-2. **Core Financial ML & Risk**: *Advances in Financial Machine Learning*, *Machine Learning for Asset Managers*, and *Quantitative Risk Management*.
-3. **Execution & Research Literature**: *Reinforcement Learning for Optimized Trade Execution*, *Optimal Execution and Block Trade Pricing*, and *Microstructure in the Machine Age*.
-4. **Formal Programs & Communities**: [WorldQuant MScFE](https://wqu.org/programs/mscfe), [CQF](https://www.cqf.com/), [Thalesians](https://thalesians.com/), [Man AHL Technology](https://www.man.com/technology), and [AQR - The Curious Investor](https://open.spotify.com/show/1xN5mg9TuhyZ5oYi68bgY5).
+1. **Classical Quantitative Foundations**: Read Markowitz (*Portfolio Selection* / Efficient Frontier), Sharpe (CAPM), Black-Scholes, Merton, Fama-French, and Bachelier's 1900 thesis; pair with *Hull*, *Shreve*, and [MIT 18.S096](https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/).
+2. **Financial ML, Risk & Backtesting**: Study *Advances in Financial Machine Learning*, *Machine Learning for Asset Managers*, *Quantitative Risk Management*, plus PBO, Deflated Sharpe Ratio, Hierarchical Risk Parity (HRP), and Gu-Kelly-Xiu.
+3. **Microstructure, Execution & Tooling**: Dive into Almgren-Chriss, Avellaneda-Stoikov, and Order Flow Imbalance (OFI); practice with [QuantLib](https://www.quantlib.org/), [PyPortfolioOpt](https://pyportfolioopt.readthedocs.io/), [Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib), [QuantConnect / LEAN](https://www.quantconnect.com/docs/), and the [Kenneth R. French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html).
+4. **Credentials & Communities**: Pursue [CFA](https://www.cfainstitute.org), [FRM](https://www.garp.org), [CQF](https://www.cqf.com/), [ARPM](https://www.arpm.co), or [WorldQuant MScFE](https://wqu.org/programs/mscfe); follow [Thalesians](https://thalesians.com/), [Man AHL Technology](https://www.man.com/technology), [AQR Research Insights](https://www.aqr.com/Insights), and [AQR - The Curious Investor](https://open.spotify.com/show/1xN5mg9TuhyZ5oYi68bgY5).
