@@ -137,7 +137,7 @@ Modern ecosystem directory spanning LLMs, agents, MCP, evals, vibe/agentic codin
 
 ---
 
-<details>
+<details markdown="1">
 <summary><strong>Historical / Archived Tools (2020–2021)</strong></summary>
 
 These projects were part of the original 2020–2021 edition and are now archived, deprecated, or superseded:

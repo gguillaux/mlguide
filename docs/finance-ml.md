@@ -127,7 +127,7 @@ Dedicated track curating consecrated classical papers (including Markowitz Mean-
 
 ---
 
-<details>
+<details markdown="1">
 <summary><strong>Historical / Archived References (2020–2021)</strong></summary>
 
 - **(2019) AI Pioneers in Investment Management** (`cfainstitute.org/-/media/documents/survey/AI-Pioneers-in-Investment-Management.ashx`) — Original PDF URL now returns `404`.

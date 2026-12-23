@@ -136,7 +136,7 @@ High-signal practitioners, research labs, engineering blogs, newsletters, GitHub
 
 ---
 
-<details>
+<details markdown="1">
 <summary><strong>Historical / Archived Organizations (2020–2021)</strong></summary>
 
 - **Algorithmia** (`algorithmia.com/blog`) — ML deployment platform acquired by DataRobot in 2021.

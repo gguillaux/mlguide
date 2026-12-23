@@ -1,5 +1,3 @@
-<div align="center">
-
 # ML Guide
 
 **A curated, multi-language knowledge hub for Machine Learning, LLMs, and Vibe / Agentic Coding.**
@@ -10,8 +8,6 @@
 [![Markdown Lint](https://github.com/gguillaux/mlguide/actions/workflows/markdownlint.yml/badge.svg)](https://github.com/gguillaux/mlguide/actions/workflows/markdownlint.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/gguillaux/mlguide/blob/master/CONTRIBUTING.md)
-
-</div>
 
 This repository centralizes high-signal courses, articles, books, papers, libraries, and communities across **four core tracks**: Classical ML & Deep Learning, Large Language Models & Agents, Vibe Coding & Agentic Software Engineering, and Quantitative Finance — with strong multi-language and Portuguese (`PT-BR`) coverage.
 

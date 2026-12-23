@@ -81,7 +81,7 @@ Essential essays, architectural blueprints, and practitioner field guides coveri
 
 ---
 
-<details>
+<details markdown="1">
 <summary><strong>Historical / Archived Articles (2020–2021)</strong></summary>
 
 - **How to Build a Machine Learning Project in Elixir** (`dzone.com/articles/how-to-build-a-machine-learning-project-in-elixir`) — Removed (`410 Gone`).

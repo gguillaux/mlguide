@@ -112,7 +112,7 @@ Curated online courses, hands-on MOOCs, graduate programs, and certifications ac
 
 ---
 
-<details>
+<details markdown="1">
 <summary><strong>Historical / Archived Programs (2020–2021)</strong></summary>
 
 - **Microsoft AI School** (`aischool.microsoft.com`) — Consolidated into [Microsoft Learn](https://learn.microsoft.com/en-us/training/).
