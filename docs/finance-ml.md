@@ -2,8 +2,6 @@
 
 Dedicated track curating books, research papers, academic programs, certifications, and communities at the intersection of machine learning, quantitative finance, risk management, and algorithmic execution.
 
-Quick jumps: [Books](#books) · [Research Papers](#research-papers) · [Thesis & Slides](#thesis-presentations) · [Programs & Certifications](#programs-certifications) · [Communities, Blogs & Podcasts](#communities-blogs-podcasts)
-
 ---
 
 ## Books

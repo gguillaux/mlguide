@@ -2,8 +2,6 @@
 
 Curated online courses, hands-on MOOCs, graduate programs, and certifications across LLMs, agentic systems, vibe/agentic coding, classical ML, and MLOps.
 
-Quick jumps: [LLMs & Agents](#llms-post-training-agentic-systems-20242026) · [Vibe & Agentic Coding](#vibe-coding-agentic-software-engineering-20252026) · [Core ML, DL & MLOps](#core-machine-learning-deep-learning-mlops) · [Graduate Programs](#mba-masters-phd) · [Certifications](#certifications)
-
 ---
 
 ## LLMs, Post-Training & Agentic Systems (2024–2026)

@@ -2,8 +2,6 @@
 
 Four structured, role-based roadmaps to help you navigate this guide from fundamentals to production systems.
 
-Quick jumps: [Classical ML & DL](#path-1-classical-ml-deep-learning-engineer) · [LLM & Agentic AI](#path-2-llm-agentic-ai-engineer) · [Vibe → Agentic Coding](#path-3-vibe-coder-agentic-software-engineer) · [Quant Finance & ML](#path-4-quantitative-finance-ml-practitioner)
-
 ---
 
 ```mermaid

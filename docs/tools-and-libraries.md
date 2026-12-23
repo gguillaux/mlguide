@@ -2,8 +2,6 @@
 
 Modern ecosystem directory spanning LLMs, agents, MCP, evals, vibe/agentic coding tools, classical ML, multi-language libraries, and cloud free tiers. Retired 2020–2021 tools are preserved in the collapsed archive at the bottom.
 
-Quick jumps: [LLM, Agent & Eval Stack](#llm-agent-inference-eval-ecosystem) · [Vibe & Agentic Coding Tools](#vibe-coding-agentic-coding-tools) · [Python ML & Data](#classical-ml-deep-learning-data-engineering-python) · [Other Languages](#multi-language-libraries) · [Cloud Free Tiers](#cloud-free-tiers) · [Platforms & Notebooks](#notebooks-visual-ai-platforms) · [Archive](#historical-archived-tools-20202021)
-
 ---
 
 ## LLM, Agent, Inference & Eval Ecosystem

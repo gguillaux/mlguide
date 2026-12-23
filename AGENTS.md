@@ -26,6 +26,7 @@ Instructions for AI coding agents contributing to `mlguide`.
 ## Verification
 
 Before completing edits, check:
+
 - All relative links resolve (`README.md` uses `docs/*.md`; `docs/*.md` uses sibling `*.md`).
 - Zero tracking/redirect URLs, zero schemeless links, and zero duplicate URLs within the same file.
 - `mkdocs.yml` and `.github/workflows/*.yml` are valid YAML and `.markdownlint.json` is valid JSON.

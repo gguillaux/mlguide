@@ -2,8 +2,6 @@
 
 High-signal practitioners, research labs, engineering blogs, newsletters, GitHub reference repos, meetups, podcasts, social accounts, and YouTube channels.
 
-Quick jumps: [Practitioners](#authors-practitioners) · [Research Labs](#research-labs-projects) · [Tutorials & Notes](#tutorials-notes) · [Blogs & Newsletters](#blogs-newsletters) · [GitHub Repos](#github-reference-repos) · [Meetups](#meetups) · [Podcasts](#podcasts) · [X / Twitter](#x-twitter) · [YouTube](#youtube)
-
 ---
 
 ## Authors & Practitioners

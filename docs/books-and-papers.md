@@ -2,8 +2,6 @@
 
 Annotated books (spanning LLMs, AI engineering, classical ML, statistics, and multiple programming languages) plus foundational research papers. Quantitative Finance books and papers live in **[Quant Finance & ML](finance-ml.md)**.
 
-Quick jumps: [LLMs & Modern AI Engineering](#llms-modern-ai-engineering) · [Core Textbooks](#core-ai-ml-textbooks-foundations) · [Strategy & Ethics](#ai-strategy-ethics-general-reading) · [Books by Language](#books-by-programming-language) · [Landmark Papers](#landmark-papers)
-
 ---
 
 ## LLMs & Modern AI Engineering

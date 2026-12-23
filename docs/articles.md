@@ -2,8 +2,6 @@
 
 Essential essays, architectural blueprints, and practitioner field guides covering LLM engineering, context engineering, agentic workflows, evaluations, vibe coding, and classic ML/DS lessons.
 
-Quick jumps: [LLM, Context & Agent Systems](#llm-context-engineering-agent-systems-20242026) · [Vibe Coding & Agentic Engineering](#vibe-coding-agentic-software-engineering-20252026) · [Classic ML & DS (EN)](#classic-ml-data-science-engineering-english) · [Portuguese Articles](#portuguese-articles-pt-br)
-
 ---
 
 ## LLM, Context Engineering & Agent Systems (2024–2026)
