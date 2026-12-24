@@ -21,6 +21,8 @@
     "Intermediate",
     "Advanced",
     "Anthropic",
+    "DeepLearning.AI",
+    "Stanford",
     "Hugging Face",
     "Markowitz",
     "XVA",
@@ -31,6 +33,107 @@
     "FRM",
     "CQF",
   ];
+
+  const COURSE_PROVIDERS = [
+    { re: /Stanford/i, name: "Stanford", url: "https://www.google.com/s2/favicons?domain=stanford.edu&sz=128", abbr: "SU" },
+    { re: /UC Berkeley/i, name: "UC Berkeley", url: "https://www.google.com/s2/favicons?domain=berkeley.edu&sz=128", abbr: "UCB" },
+    { re: /Hugging Face/i, name: "Hugging Face", url: "https://github.com/huggingface.png?size=128", abbr: "HF" },
+    { re: /Anthropic/i, name: "Anthropic", url: "https://github.com/anthropics.png?size=128", abbr: "AN" },
+    { re: /DeepLearning\.AI/i, name: "DeepLearning.AI", url: "https://github.com/deeplearning-ai.png?size=128", abbr: "DL" },
+    { re: /Replit/i, name: "Replit", url: "https://github.com/replit.png?size=128", abbr: "RP" },
+    { re: /Karpathy/i, name: "Andrej Karpathy", url: "https://github.com/karpathy.png?size=128", abbr: "AK" },
+    { re: /Hamel Husain/i, name: "Hamel Husain", url: "https://github.com/hamelsmu.png?size=128", abbr: "HH" },
+    { re: /Shreya Shankar/i, name: "Shreya Shankar", url: "https://github.com/shreyashankar.png?size=128", abbr: "SS" },
+    { re: /fast\.ai/i, name: "fast.ai", url: "https://github.com/fastai.png?size=128", abbr: "FA" },
+    { re: /\bMIT\b/i, name: "MIT", url: "https://www.google.com/s2/favicons?domain=mit.edu&sz=128", abbr: "MIT" },
+    { re: /Goku Mohandas|Made With ML/i, name: "Made With ML", url: "https://github.com/GokuMohandas.png?size=128", abbr: "ML" },
+    { re: /FSDL/i, name: "FSDL", url: "https://www.google.com/s2/favicons?domain=fullstackdeeplearning.com&sz=128", abbr: "FS" },
+  ];
+
+  function resolveProviders(providerText, fallbackHref) {
+    const matches = [];
+    COURSE_PROVIDERS.forEach((p) => {
+      const m = p.re.exec(providerText);
+      if (m) {
+        matches.push({ idx: m.index, provider: p });
+      }
+    });
+    matches.sort((a, b) => a.idx - b.idx);
+    if (matches.length > 0) {
+      return matches.slice(0, 2).map((m) => m.provider);
+    }
+
+    if (fallbackHref && /^https?:\/\//i.test(fallbackHref)) {
+      try {
+        const host = new URL(fallbackHref).hostname;
+        const words = providerText
+          .replace(/[^a-zA-Z0-9\s]/g, " ")
+          .trim()
+          .split(/\s+/)
+          .filter(Boolean);
+        const abbr =
+          words.length >= 2
+            ? `${words[0][0]}${words[1][0]}`.toUpperCase()
+            : (words[0] || "CO").slice(0, 2).toUpperCase();
+        return [
+          {
+            name: providerText,
+            url: `https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=128`,
+            abbr,
+          },
+        ];
+      } catch (_) {
+        return [];
+      }
+    }
+    return [];
+  }
+
+  function createProviderThumbs(providers, sizeClass) {
+    const wrap = document.createElement("span");
+    wrap.className = `provider-thumbs ${sizeClass}`;
+    providers.forEach((p) => {
+      const img = document.createElement("img");
+      img.className = "provider-thumb";
+      img.src = p.url;
+      img.alt = p.name;
+      img.title = p.name;
+      img.loading = "lazy";
+      const swap = () => {
+        if (img.dataset.mlgFallbackApplied === "1") return;
+        img.dataset.mlgFallbackApplied = "1";
+        const fb = document.createElement("span");
+        fb.className = "provider-thumb-fallback";
+        fb.title = p.name;
+        fb.textContent = p.abbr;
+        img.replaceWith(fb);
+      };
+      img.addEventListener("error", swap);
+      if (img.complete && img.naturalWidth === 0) {
+        swap();
+      }
+      wrap.appendChild(img);
+    });
+    return wrap;
+  }
+
+  function getSavedCourseView() {
+    try {
+      const v = window.localStorage.getItem("mlg-course-view");
+      if (v === "cards" || v === "table") return v;
+    } catch (_) {
+      // Ignore storage errors
+    }
+    return "cards";
+  }
+
+  function saveCourseView(mode) {
+    try {
+      window.localStorage.setItem("mlg-course-view", mode);
+    } catch (_) {
+      // Ignore storage errors
+    }
+  }
 
   function enhanceTables() {
     const tables = document.querySelectorAll("article table");
@@ -43,6 +146,12 @@
       if (rows.length < 4) return;
       table.dataset.mlgInit = "1";
 
+      const headers = Array.from(thead.querySelectorAll("th"));
+      const isCourseTable =
+        headers.length >= 4 &&
+        headers[0].textContent.trim().toLowerCase() === "course" &&
+        headers[1].textContent.trim().toLowerCase() === "provider";
+
       const fullText = rows.map((r) => r.textContent.toLowerCase()).join("\n");
       const matchingChips = CANDIDATE_CHIPS.filter((c) => fullText.includes(c.toLowerCase())).slice(0, 7);
 
@@ -52,7 +161,7 @@
       const input = document.createElement("input");
       input.type = "search";
       input.className = "table-search";
-      input.placeholder = "Filter rows...";
+      input.placeholder = isCourseTable ? "Filter courses..." : "Filter rows...";
       input.setAttribute("aria-label", "Filter table rows");
       controls.appendChild(input);
 
@@ -90,6 +199,153 @@
         controls.appendChild(chipWrap);
       }
 
+      const anchor = table.closest(".md-typeset__scrollwrap") || table;
+      let courseGrid = null;
+      const rowToCard = isCourseTable ? new Map() : null;
+
+      if (isCourseTable) {
+        courseGrid = document.createElement("div");
+        courseGrid.className = "course-grid";
+
+        rows.forEach((tr) => {
+          const tds = tr.children;
+          const courseLink = tds[0]?.querySelector("a");
+          const providerCell = tds[1];
+          const providerText = (providerCell?.textContent || "").trim();
+          if (providerCell) {
+            providerCell.dataset.sortKey = providerText;
+          }
+          const providers = resolveProviders(providerText, courseLink?.href || "");
+
+          if (providerCell && providers.length > 0) {
+            providerCell.innerHTML = "";
+            const inlineWrap = document.createElement("div");
+            inlineWrap.className = "provider-cell";
+            inlineWrap.appendChild(createProviderThumbs(providers, "provider-thumbs--sm"));
+            const nameSpan = document.createElement("span");
+            nameSpan.className = "provider-name";
+            nameSpan.textContent = providerText;
+            inlineWrap.appendChild(nameSpan);
+            providerCell.appendChild(inlineWrap);
+          }
+
+          const card = document.createElement("article");
+          card.className = "course-card";
+
+          const top = document.createElement("div");
+          top.className = "course-card-top";
+          if (providers.length > 0) {
+            top.appendChild(createProviderThumbs(providers, "provider-thumbs--lg"));
+          }
+
+          const meta = document.createElement("div");
+          meta.className = "course-card-meta";
+          if (courseLink) {
+            const titleLink = courseLink.cloneNode(true);
+            titleLink.className = "course-card-title";
+            titleLink.target = "_blank";
+            titleLink.rel = "noopener noreferrer";
+            meta.appendChild(titleLink);
+          } else {
+            const titleSpan = document.createElement("span");
+            titleSpan.className = "course-card-title";
+            titleSpan.textContent = (tds[0]?.textContent || "").trim();
+            meta.appendChild(titleSpan);
+          }
+          const provSpan = document.createElement("span");
+          provSpan.className = "course-card-provider";
+          provSpan.textContent = providerText;
+          meta.appendChild(provSpan);
+          top.appendChild(meta);
+          card.appendChild(top);
+
+          if (tds[2]) {
+            const focus = document.createElement("div");
+            focus.className = "course-card-focus";
+            focus.innerHTML = tds[2].innerHTML;
+            card.appendChild(focus);
+          }
+
+          const badges = document.createElement("div");
+          badges.className = "course-card-badges";
+          const levelText = (tds[3]?.textContent || "").trim();
+          const costText = (tds[4]?.textContent || "").trim();
+          const langText = (tds[5]?.textContent || "").trim();
+
+          if (levelText) {
+            const b = document.createElement("span");
+            b.className = "course-badge course-badge--level";
+            b.textContent = levelText;
+            badges.appendChild(b);
+          }
+          if (costText) {
+            const b = document.createElement("span");
+            const isFree = costText.toLowerCase().includes("free");
+            b.className = `course-badge${isFree ? " course-badge--free" : ""}`;
+            b.textContent = costText;
+            badges.appendChild(b);
+          }
+          if (langText) {
+            const b = document.createElement("span");
+            b.className = "course-badge course-badge--lang";
+            b.textContent = langText;
+            badges.appendChild(b);
+          }
+          if (badges.children.length > 0) {
+            card.appendChild(badges);
+          }
+
+          courseGrid.appendChild(card);
+          rowToCard.set(tr, card);
+        });
+
+        anchor.parentNode.insertBefore(courseGrid, anchor.nextSibling);
+
+        const viewToggle = document.createElement("div");
+        viewToggle.className = "view-toggle";
+        viewToggle.setAttribute("role", "group");
+        viewToggle.setAttribute("aria-label", "Toggle course view");
+
+        const cardsBtn = document.createElement("button");
+        cardsBtn.type = "button";
+        cardsBtn.className = "view-toggle-btn";
+        cardsBtn.textContent = "Cards";
+
+        const tableBtn = document.createElement("button");
+        tableBtn.type = "button";
+        tableBtn.className = "view-toggle-btn";
+        tableBtn.textContent = "Table";
+
+        function applyViewMode(mode) {
+          const isCards = mode === "cards";
+          cardsBtn.classList.toggle("active", isCards);
+          tableBtn.classList.toggle("active", !isCards);
+          cardsBtn.setAttribute("aria-pressed", String(isCards));
+          tableBtn.setAttribute("aria-pressed", String(!isCards));
+          courseGrid.style.display = isCards ? "" : "none";
+          anchor.style.display = isCards ? "none" : "";
+        }
+
+        cardsBtn.addEventListener("click", () => {
+          saveCourseView("cards");
+          window.dispatchEvent(new CustomEvent("mlg-course-view-change", { detail: "cards" }));
+        });
+        tableBtn.addEventListener("click", () => {
+          saveCourseView("table");
+          window.dispatchEvent(new CustomEvent("mlg-course-view-change", { detail: "table" }));
+        });
+        window.addEventListener("mlg-course-view-change", (ev) => {
+          if (courseGrid.isConnected) {
+            applyViewMode(ev.detail);
+          }
+        });
+
+        viewToggle.appendChild(cardsBtn);
+        viewToggle.appendChild(tableBtn);
+        controls.appendChild(viewToggle);
+        applyViewMode(getSavedCourseView());
+      }
+
       const countEl = document.createElement("span");
       countEl.className = "table-count";
       countEl.textContent = `${rows.length} / ${rows.length}`;
@@ -102,18 +358,18 @@
           const text = row.textContent.toLowerCase();
           const show = (!q || text.includes(q)) && (!activeChip || text.includes(activeChip));
           row.style.display = show ? "" : "none";
+          if (rowToCard && rowToCard.has(row)) {
+            rowToCard.get(row).style.display = show ? "" : "none";
+          }
           if (show) visible += 1;
         });
         countEl.textContent = `${visible} / ${rows.length}`;
       }
 
       input.addEventListener("input", applyFilter);
-
-      const anchor = table.closest(".md-typeset__scrollwrap") || table;
       anchor.parentNode.insertBefore(controls, anchor);
 
       // Sortable headers
-      const headers = Array.from(thead.querySelectorAll("th"));
       headers.forEach((th, colIdx) => {
         th.classList.add("mlg-sortable");
         let dir = 0;
@@ -127,8 +383,10 @@
 
           const currentRows = Array.from(tbody.querySelectorAll("tr"));
           currentRows.sort((a, b) => {
-            const av = (a.children[colIdx]?.textContent || "").trim();
-            const bv = (b.children[colIdx]?.textContent || "").trim();
+            const ac = a.children[colIdx];
+            const bc = b.children[colIdx];
+            const av = (ac?.dataset.sortKey || ac?.textContent || "").trim();
+            const bv = (bc?.dataset.sortKey || bc?.textContent || "").trim();
             const an = Number(av);
             const bn = Number(bv);
             if (!Number.isNaN(an) && !Number.isNaN(bn) && av !== "" && bv !== "") {
@@ -136,7 +394,12 @@
             }
             return av.localeCompare(bv, undefined, { numeric: true, sensitivity: "base" }) * dir;
           });
-          currentRows.forEach((r) => tbody.appendChild(r));
+          currentRows.forEach((r) => {
+            tbody.appendChild(r);
+            if (courseGrid && rowToCard && rowToCard.has(r)) {
+              courseGrid.appendChild(rowToCard.get(r));
+            }
+          });
         });
       });
     });
@@ -547,8 +810,43 @@
     render();
   }
 
+  function enhanceCourseLists() {
+    const isCoursesPage =
+      window.location.pathname.includes("/courses") ||
+      (document.querySelector("article h1")?.textContent || "").includes("Courses");
+    if (!isCoursesPage) return;
+
+    document.querySelectorAll("article ul li").forEach((li) => {
+      if (li.dataset.mlgListIcon === "1") return;
+      if (li.closest("details") || li.closest("ul.task-list")) return;
+      if (li.querySelector(":scope > ul")) return;
+
+      const link = li.querySelector('a[href^="http"]');
+      if (!link) return;
+      li.dataset.mlgListIcon = "1";
+
+      try {
+        const host = new URL(link.href).hostname;
+        const img = document.createElement("img");
+        img.className = "course-list-thumb";
+        img.src = `https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=64`;
+        img.alt = "";
+        img.loading = "lazy";
+        img.addEventListener("error", () => img.remove());
+        if (img.complete && img.naturalWidth === 0) {
+          img.remove();
+          return;
+        }
+        li.insertBefore(img, li.firstChild);
+      } catch (_) {
+        // Ignore malformed URLs
+      }
+    });
+  }
+
   function initAll() {
     enhanceTables();
+    enhanceCourseLists();
     enhanceTaskLists();
     enhanceBookCovers();
     initStackBuilder();

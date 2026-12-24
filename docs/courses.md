@@ -27,8 +27,8 @@ Curated online courses, hands-on MOOCs, graduate programs, and certifications ac
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Claude Code: A Highly Agentic Coding Assistant](https://www.deeplearning.ai/short-courses/claude-code-a-highly-agentic-coding-assistant/)** | DeepLearning.AI + Anthropic | Codebase exploration, refactoring, `CLAUDE.md`, MCP integration, and git worktree workflows | Intermediate | Free | `EN` |
 | **[Agent Skills with Anthropic](https://www.deeplearning.ai/short-courses/agent-skills-with-anthropic/)** | DeepLearning.AI + Anthropic | Building reusable `SKILL.md` modules, progressive disclosure, Agent SDK, and MCP | Intermediate | Free | `EN` |
-| **[Vibe Coding 101 with Replit](https://www.deeplearning.ai/short-courses/vibe-coding-101-with-replit/)** | DeepLearning.AI | Rapid natural-language prototyping, iterative debugging, and shipping MVPs | Beginner | Free | `EN` |
-| **[MCP: Build Rich-Context AI Apps with Anthropic](https://www.deeplearning.ai/short-courses/mcp-build-rich-context-ai-apps-with-anthropic/)** | DeepLearning.AI | Designing and integrating MCP servers and clients into production dev workflows | Intermediate | Free | `EN` |
+| **[Vibe Coding 101 with Replit](https://www.deeplearning.ai/short-courses/vibe-coding-101-with-replit/)** | DeepLearning.AI + Replit | Rapid natural-language prototyping, iterative debugging, and shipping MVPs | Beginner | Free | `EN` |
+| **[MCP: Build Rich-Context AI Apps with Anthropic](https://www.deeplearning.ai/short-courses/mcp-build-rich-context-ai-apps-with-anthropic/)** | DeepLearning.AI + Anthropic | Designing and integrating MCP servers and clients into production dev workflows | Intermediate | Free | `EN` |
 
 ---
 
