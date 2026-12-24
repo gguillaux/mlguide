@@ -40,7 +40,8 @@ flowchart LR
 | **[Articles & Field Guides](docs/articles.md)** | Engineering essays, foundational academic articles (Sutton, Karpathy, Olah, Anthropic), evals, and agentic coding guides |
 | **[Books & Papers](docs/books-and-papers.md)** | Modern AI engineering & multi-language ML books plus 45+ landmark papers (ML, DL, CV, LLMs, RL, agents, causal inference) |
 | **[Tools & Libraries](docs/tools-and-libraries.md)** | Modern ML, LLM inference, agent, MCP, eval, and AI coding tools, plus cloud free tiers and archived legacy libraries |
-| **[Quant Finance & ML](docs/finance-ml.md)** | Dedicated track for financial ML books, execution papers, thesis, degrees, certifications, and quant communities |
+| **[Quant Finance & ML](docs/finance-ml.md)** | Dedicated track for financial ML books, execution papers, XVA, AAD, theses, degrees, certifications, and quant communities |
+| **[Interactive Labs](docs/labs.md)** | Client-side simulators for Markowitz Efficient Frontier, Black-Scholes/Greeks/AAD, and IRS CVA exposure profiles |
 | **[Communities & Media](docs/communities.md)** | Practitioners, research labs, blogs, GitHub reference repos, meetups, podcasts, X/Twitter, and YouTube channels |
 
 ---

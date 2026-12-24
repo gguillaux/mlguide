@@ -33,6 +33,17 @@ theme:
     - search.highlight
     - content.code.copy
 
+extra_css:
+  - https://unpkg.com/katex@0.16.11/dist/katex.min.css
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/katex.js
+  - https://unpkg.com/katex@0.16.11/dist/katex.min.js
+  - https://unpkg.com/katex@0.16.11/dist/contrib/auto-render.min.js
+  - javascripts/extra.js
+  - javascripts/labs.js
+
 markdown_extensions:
   - admonition
   - attr_list
@@ -40,7 +51,17 @@ markdown_extensions:
   - tables
   - toc:
       permalink: true
+  - pymdownx.arithmatex:
+      generic: true
   - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+      clickable_checkbox: true
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
@@ -55,4 +76,5 @@ nav:
   - Books & Papers: books-and-papers.md
   - Tools & Libraries: tools-and-libraries.md
   - Quant Finance & ML: finance-ml.md
+  - Interactive Labs: labs.md
   - Communities & Media: communities.md

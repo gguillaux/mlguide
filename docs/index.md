@@ -29,15 +29,73 @@ flowchart LR
 
 ## Explore the Guide
 
-| Section | What You'll Find |
-| :--- | :--- |
-| **[Learning Paths](learning-paths.md)** | Ordered roadmaps for ML Engineers, LLM/Agent Engineers, Vibe Coders → Agentic Engineers, and Quant Finance practitioners |
-| **[Courses](courses.md)** | 2024–2026 LLM, Agent, MCP, and Vibe Coding courses alongside classic ML, DL, MLOps, degrees, and certifications |
-| **[Articles & Field Guides](articles.md)** | Engineering essays, foundational academic articles (Sutton, Karpathy, Olah, Anthropic), evals, and agentic coding guides |
-| **[Books & Papers](books-and-papers.md)** | Modern AI engineering & multi-language ML books plus 45+ landmark papers (ML, DL, CV, LLMs, RL, agents, causal inference) |
-| **[Tools & Libraries](tools-and-libraries.md)** | Modern ML, LLM inference, agent, MCP, eval, and AI coding tools, plus cloud free tiers and archived legacy libraries |
-| **[Quant Finance & ML](finance-ml.md)** | Dedicated track for financial ML books, execution papers, thesis, degrees, certifications, and quant communities |
-| **[Communities & Media](communities.md)** | Practitioners, research labs, blogs, GitHub reference repos, meetups, podcasts, X/Twitter, and YouTube channels |
+<div class="grid cards" markdown>
+
+-   :material-map-marker-path:{ .lg .middle } **Learning Paths**
+
+    ---
+
+    Role-based roadmaps with interactive checklists saved in your browser.
+
+    [:octicons-arrow-right-24: Open Paths](learning-paths.md)
+
+-   :material-school:{ .lg .middle } **Courses**
+
+    ---
+
+    2024–2026 LLM, Agent, MCP, and Vibe Coding courses alongside ML, DL, degrees, and certifications.
+
+    [:octicons-arrow-right-24: Browse Courses](courses.md)
+
+-   :material-file-document-outline:{ .lg .middle } **Articles & Field Guides**
+
+    ---
+
+    Engineering essays, foundational academic articles (Sutton, Karpathy, Olah, Anthropic), evals, and agentic coding guides.
+
+    [:octicons-arrow-right-24: Read Articles](articles.md)
+
+-   :material-book-open-page-variant:{ .lg .middle } **Books & Papers**
+
+    ---
+
+    Visual book grid with cover thumbnails plus 45+ landmark papers across ML, DL, CV, LLMs, RL, and agents.
+
+    [:octicons-arrow-right-24: Explore Library](books-and-papers.md)
+
+-   :material-toolbox-outline:{ .lg .middle } **Tools & Libraries**
+
+    ---
+
+    LLM inference, agent, MCP, eval, and AI coding tools, plus tabbed multi-language ML libraries.
+
+    [:octicons-arrow-right-24: View Stack](tools-and-libraries.md)
+
+-   :material-chart-line:{ .lg .middle } **Quant Finance & ML**
+
+    ---
+
+    Classical papers (Markowitz, Black-Scholes), XVA, AAD, financial ML, theses, books with covers, and certifications.
+
+    [:octicons-arrow-right-24: Open Quant Track](finance-ml.md)
+
+-   :material-flask-outline:{ .lg .middle } **Interactive Labs**
+
+    ---
+
+    Client-side simulators for Markowitz Efficient Frontier, Black-Scholes/Greeks/AAD, and IRS CVA exposure profiles.
+
+    [:octicons-arrow-right-24: Launch Labs](labs.md)
+
+-   :material-account-group-outline:{ .lg .middle } **Communities & Media**
+
+    ---
+
+    Practitioners, research labs, blogs, GitHub reference repos, meetups, podcasts, X/Twitter, and YouTube channels.
+
+    [:octicons-arrow-right-24: Join Community](communities.md)
+
+</div>
 
 ---
 

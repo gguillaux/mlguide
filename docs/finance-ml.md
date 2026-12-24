@@ -4,6 +4,25 @@ Dedicated track curating consecrated classical papers (including Markowitz Mean-
 
 ---
 
+!!! tip "Try the Interactive Quant Labs"
+    Explore live client-side simulators for the **[Markowitz Efficient Frontier, Black-Scholes Greeks & AAD Complexity, and IRS Exposure / CVA](labs.md)**.
+
+## Key Equations
+
+=== "Markowitz (1952)"
+    $$\min_{\mathbf{w}} \; \mathbf{w}^\top \Sigma \mathbf{w} \qquad \text{s.t.} \quad \mathbf{w}^\top \boldsymbol{\mu} = \mu_p, \quad \mathbf{w}^\top \mathbf{1} = 1$$
+
+=== "Black-Scholes PDE (1973)"
+    $$\frac{\partial V}{\partial t} + \frac{1}{2}\sigma^2 S^2 \frac{\partial^2 V}{\partial S^2} + r S \frac{\partial V}{\partial S} - r V = 0$$
+
+=== "Unilateral CVA (XVA)"
+    $$\text{CVA} = (1 - R) \int_0^T DF(t)\,\text{EE}(t)\,d\mathbb{P}(\tau \le t)$$
+
+=== "Reverse-Mode AAD"
+    $$\bar{x}_i = \sum_{j:\, i \to j} \bar{x}_j \frac{\partial x_j}{\partial x_i} \implies \text{cost}(\nabla V) \approx 4 \times \text{cost}(V)$$
+
+---
+
 ## Research Papers
 
 ### Classical Portfolio Theory, Asset Pricing, Derivatives & Risk
@@ -89,33 +108,210 @@ Dedicated track curating consecrated classical papers (including Markowitz Mean-
 
 ### Classical Quantitative Finance & Derivatives
 
-- ***Active Portfolio Management*** — Quantitative framework for alpha forecasting, information ratio, and portfolio construction (Grinold & Kahn). [Amazon](https://www.amazon.com/dp/0070248826/) `EN`
-- ***Expected Returns*** — Comprehensive practitioner guide to asset class and factor risk premia (Antti Ilmanen). [Amazon](https://www.amazon.com/dp/1119990726/) `EN`
-- ***Options, Futures, and Other Derivatives*** — Industry-standard reference on pricing, hedging, and derivatives markets (John C. Hull). [Amazon](https://www.amazon.com/dp/013693997X/) `EN`
-- ***Quantitative Risk Management*** — Standard graduate reference on market, credit, and extreme value risk (McNeil, Frey & Embrechts). [Amazon](https://www.amazon.com/dp/B00VVV48V4/) · [Tutorial Site](https://qrmtutorial.org/) `EN`
-- ***Stochastic Calculus for Finance II: Continuous-Time Models*** — Classic graduate textbook on Brownian motion, Itô calculus, and martingale pricing (Steven E. Shreve). [Springer](https://link.springer.com/book/9780387401010) · [Amazon](https://www.amazon.com/dp/0387401016/) `EN`
-- ***The Volatility Surface: A Practitioner's Guide*** — Implied volatility modeling, local vs. stochastic volatility, and option smiles (Jim Gatheral). [Wiley](https://www.wiley.com/en-us/The+Volatility+Surface%3A+A+Practitioner%27s+Guide-p-9780471792512) `EN`
+<div class="book-grid" markdown="1">
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/isbn/0070248826-M.jpg?default=false" alt="Active Portfolio Management" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Active Portfolio Management*** — Quantitative framework for alpha forecasting, information ratio, and portfolio construction (Grinold & Kahn). [Amazon](https://www.amazon.com/dp/0070248826/) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/isbn/1119990726-M.jpg?default=false" alt="Expected Returns" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Expected Returns*** — Comprehensive practitioner guide to asset class and factor risk premia (Antti Ilmanen). [Amazon](https://www.amazon.com/dp/1119990726/) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/id/87764-M.jpg" alt="Options, Futures, and Other Derivatives" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Options, Futures, and Other Derivatives*** — Industry-standard reference on pricing, hedging, and derivatives markets (John C. Hull). [Amazon](https://www.amazon.com/dp/013693997X/) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/isbn/0691166277-M.jpg?default=false" alt="Quantitative Risk Management" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Quantitative Risk Management*** — Standard graduate reference on market, credit, and extreme value risk (McNeil, Frey & Embrechts). [Amazon](https://www.amazon.com/dp/B00VVV48V4/) · [Tutorial Site](https://qrmtutorial.org/) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/isbn/9780387401010-M.jpg?default=false" alt="Stochastic Calculus for Finance II: Continuous-Time Models" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Stochastic Calculus for Finance II: Continuous-Time Models*** — Classic graduate textbook on Brownian motion, Itô calculus, and martingale pricing (Steven E. Shreve). [Springer](https://link.springer.com/book/9780387401010) · [Amazon](https://www.amazon.com/dp/0387401016/) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/isbn/9780471792512-M.jpg?default=false" alt="The Volatility Surface: A Practitioner's Guide" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***The Volatility Surface: A Practitioner's Guide*** — Implied volatility modeling, local vs. stochastic volatility, and option smiles (Jim Gatheral). [Wiley](https://www.wiley.com/en-us/The+Volatility+Surface%3A+A+Practitioner%27s+Guide-p-9780471792512) `EN`
+
+</div>
+</div>
+
+</div>
 
 ### Financial Machine Learning & Python
 
-- ***Advances in Financial Machine Learning*** — Marcos López de Prado's landmark guide to labeling, purging, backtesting, and feature importance for financial data. [Amazon](https://www.amazon.com/dp/B079KLDW21/) `EN`
-- ***Big Data and Machine Learning in Quantitative Investment*** — Practical essays covering alternative data, NLP, and factor modeling in quant funds. [Amazon](https://www.amazon.com/dp/B07LC5RGK4/) `EN`
-- ***Derivatives Analytics with Python*** — Data analysis, simulation, calibration, and hedging for options and derivatives. [Amazon](https://www.amazon.com/dp/B0104CGB1A/) `EN`
-- ***Machine Learning for Algorithmic Trading (Companion Code)*** — Open-source notebooks covering alpha factors, NLP, deep learning, and backtesting (Stefan Jansen). [GitHub](https://github.com/stefan-jansen/machine-learning-for-trading) `Free` `EN`
-- ***Machine Learning for Asset Managers*** — Portfolio construction, denoising covariance matrices, and clustering techniques (López de Prado). [Amazon](https://www.amazon.com/dp/B08461XP7R/) `EN`
-- ***Machine Learning in Finance: From Theory to Practice*** — Bridging reinforcement learning, neural networks, and stochastic control for finance. [Amazon](https://www.amazon.com/dp/3030410676/) `EN`
-- ***Python for Finance: Mastering Data-Driven Finance*** — Classic guide to scientific Python for financial modeling (Yves Hilpisch). [Amazon](https://www.amazon.com/dp/B07L8NMW2P/) `EN`
+<div class="book-grid" markdown="1">
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/id/9224592-M.jpg" alt="Advances in Financial Machine Learning" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Advances in Financial Machine Learning*** — Marcos López de Prado's landmark guide to labeling, purging, backtesting, and feature importance for financial data. [Amazon](https://www.amazon.com/dp/B079KLDW21/) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/id/9233410-M.jpg" alt="Big Data and Machine Learning in Quantitative Investment" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Big Data and Machine Learning in Quantitative Investment*** — Practical essays covering alternative data, NLP, and factor modeling in quant funds. [Amazon](https://www.amazon.com/dp/B07LC5RGK4/) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/id/9414830-M.jpg" alt="Derivatives Analytics with Python" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Derivatives Analytics with Python*** — Data analysis, simulation, calibration, and hedging for options and derivatives. [Amazon](https://www.amazon.com/dp/B0104CGB1A/) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/id/11979900-M.jpg" alt="Machine Learning for Algorithmic Trading (Companion Code)" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Machine Learning for Algorithmic Trading (Companion Code)*** — Open-source notebooks covering alpha factors, NLP, deep learning, and backtesting (Stefan Jansen). [GitHub](https://github.com/stefan-jansen/machine-learning-for-trading) `Free` `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/id/14739379-M.jpg" alt="Machine Learning for Asset Managers" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Machine Learning for Asset Managers*** — Portfolio construction, denoising covariance matrices, and clustering techniques (López de Prado). [Amazon](https://www.amazon.com/dp/B08461XP7R/) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/isbn/3030410676-M.jpg?default=false" alt="Machine Learning in Finance: From Theory to Practice" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Machine Learning in Finance: From Theory to Practice*** — Bridging reinforcement learning, neural networks, and stochastic control for finance. [Amazon](https://www.amazon.com/dp/3030410676/) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/id/8513533-M.jpg" alt="Python for Finance: Mastering Data-Driven Finance" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Python for Finance: Mastering Data-Driven Finance*** — Classic guide to scientific Python for financial modeling (Yves Hilpisch). [Amazon](https://www.amazon.com/dp/B07L8NMW2P/) `EN`
+
+</div>
+</div>
+
+</div>
 
 ### XVA, Counterparty Credit Risk & AAD
 
-- ***Counterparty Credit Risk, Collateral and Funding*** — Rigorous multi-asset-class mathematical treatment of CCR, CSA collateral, and nonlinear XVA valuation (Brigo, Morini & Pallavicini). [Wiley](https://www.wiley.com/en-us/Counterparty+Credit+Risk%2C+Collateral+and+Funding%3A+With+Pricing+Cases+For+All+Asset+Classes-p-9780470748466) `EN`
-- ***Counterparty Risk and Funding: A Tale of Two Puzzles*** — Advanced BSDE and martingale formulation of counterparty risk and funding (Crépey, Bielecki & Brigo). [Routledge](https://www.routledge.com/Counterparty-Risk-and-Funding-A-Tale-of-Two-Puzzles/Crepey-Bielecki-Brigo/p/book/9780367740061) `EN`
-- ***Evaluating Derivatives: Principles and Techniques of Algorithmic Differentiation (2nd Ed.)*** — The mathematical bible of forward/reverse-mode AD, checkpointing, and complexity bounds (Griewank & Walther). [SIAM](https://epubs.siam.org/doi/book/10.1137/1.9780898718645) `EN`
-- ***Modern Computational Finance: AAD and Parallel Simulations*** — Definitive C++ practitioner guide to production AAD, tape design, checkpointing, and parallel Monte Carlo (Antoine Savine). [Wiley](https://www.wiley.com/en-us/Modern+Computational+Finance%3A+AAD+and+Parallel+Simulations-p-9781119539452) · [GitHub (`CompFinance`)](https://github.com/asavine/CompFinance) `EN`
-- ***The Art of Differentiating Computer Programs: An Introduction to Algorithmic Differentiation*** — Practical compiler and software-engineering guide to AD/AAD implementation (Uwe Naumann). [SIAM](https://epubs.siam.org/doi/book/10.1137/1.9781611972078) `EN`
-- ***The xVA Challenge: A Valuation Adjustment Framework for Modern Derivatives Markets (5th Ed.)*** — Standard practitioner bible covering CVA, DVA, FVA, MVA, KVA, SIMM, and central clearing (Jon Gregory). [Wiley](https://www.wiley.com/en-us/The+xVA+Challenge%3A+A+Valuation+Adjustment+Framework+for+Modern+Derivatives+Markets%2C+5th+Edition-p-9781394354450) `EN`
-- ***XVA: Credit, Funding and Capital Valuation Adjustments*** — Practitioner deep dive into pricing, replication, hedging, and capital allocation across the XVA stack (Andrew Green). [Wiley](https://www.wiley.com/en-us/XVA%3A+Credit%2C+Funding+and+Capital+Valuation+Adjustments-p-9781118556788) `EN`
-- ***XVA Desks — A New Era for Risk Management*** — Desk-level architecture, governance, and risk management for XVA books (Ignacio Ruiz). [Amazon](https://www.amazon.com/dp/1137448199/) `EN`
+<div class="book-grid" markdown="1">
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/isbn/9780470748466-M.jpg?default=false" alt="Counterparty Credit Risk, Collateral and Funding" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Counterparty Credit Risk, Collateral and Funding*** — Rigorous multi-asset-class mathematical treatment of CCR, CSA collateral, and nonlinear XVA valuation (Brigo, Morini & Pallavicini). [Wiley](https://www.wiley.com/en-us/Counterparty+Credit+Risk%2C+Collateral+and+Funding%3A+With+Pricing+Cases+For+All+Asset+Classes-p-9780470748466) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/id/7540911-M.jpg" alt="Counterparty Risk and Funding: A Tale of Two Puzzles" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Counterparty Risk and Funding: A Tale of Two Puzzles*** — Advanced BSDE and martingale formulation of counterparty risk and funding (Crépey, Bielecki & Brigo). [Routledge](https://www.routledge.com/Counterparty-Risk-and-Funding-A-Tale-of-Two-Puzzles/Crepey-Bielecki-Brigo/p/book/9780367740061) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/id/1659604-M.jpg" alt="Evaluating Derivatives: Principles and Techniques of Algorithmic Differentiation (2nd Ed.)" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Evaluating Derivatives: Principles and Techniques of Algorithmic Differentiation (2nd Ed.)*** — The mathematical bible of forward/reverse-mode AD, checkpointing, and complexity bounds (Griewank & Walther). [SIAM](https://epubs.siam.org/doi/book/10.1137/1.9780898718645) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/id/12423384-M.jpg" alt="Modern Computational Finance: AAD and Parallel Simulations" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***Modern Computational Finance: AAD and Parallel Simulations*** — Definitive C++ practitioner guide to production AAD, tape design, checkpointing, and parallel Monte Carlo (Antoine Savine). [Wiley](https://www.wiley.com/en-us/Modern+Computational+Finance%3A+AAD+and+Parallel+Simulations-p-9781119539452) · [GitHub (`CompFinance`)](https://github.com/asavine/CompFinance) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<div class="book-cover-fallback"><span>AAD / SIAM</span><span>The Art of Diff. Programs</span></div>
+<div class="book-body" markdown="1">
+
+***The Art of Differentiating Computer Programs: An Introduction to Algorithmic Differentiation*** — Practical compiler and software-engineering guide to AD/AAD implementation (Uwe Naumann). [SIAM](https://epubs.siam.org/doi/book/10.1137/1.9781611972078) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/id/13812416-M.jpg" alt="The xVA Challenge: A Valuation Adjustment Framework for Modern Derivatives Markets (5th Ed.)" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***The xVA Challenge: A Valuation Adjustment Framework for Modern Derivatives Markets (5th Ed.)*** — Standard practitioner bible covering CVA, DVA, FVA, MVA, KVA, SIMM, and central clearing (Jon Gregory). [Wiley](https://www.wiley.com/en-us/The+xVA+Challenge%3A+A+Valuation+Adjustment+Framework+for+Modern+Derivatives+Markets%2C+5th+Edition-p-9781394354450) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/isbn/9781118556788-M.jpg?default=false" alt="XVA: Credit, Funding and Capital Valuation Adjustments" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***XVA: Credit, Funding and Capital Valuation Adjustments*** — Practitioner deep dive into pricing, replication, hedging, and capital allocation across the XVA stack (Andrew Green). [Wiley](https://www.wiley.com/en-us/XVA%3A+Credit%2C+Funding+and+Capital+Valuation+Adjustments-p-9781118556788) `EN`
+
+</div>
+</div>
+
+<div class="book-card" markdown="1">
+<img class="book-cover" src="https://covers.openlibrary.org/b/isbn/1137448199-M.jpg?default=false" alt="XVA Desks — A New Era for Risk Management" width="68" loading="lazy">
+<div class="book-body" markdown="1">
+
+***XVA Desks — A New Era for Risk Management*** — Desk-level architecture, governance, and risk management for XVA books (Ignacio Ruiz). [Amazon](https://www.amazon.com/dp/1137448199/) `EN`
+
+</div>
+</div>
+
+</div>
 
 ---
 

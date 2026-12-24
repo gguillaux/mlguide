@@ -76,42 +76,42 @@ Modern ecosystem directory spanning LLMs, agents, MCP, evals, vibe/agentic codin
 
 ## Multi-Language Libraries
 
-### .NET / C#
+=== ".NET / C#"
 
-- **[Accord.NET](http://accord-framework.net/)** — Scientific computing, computer vision, and ML framework for .NET.
+    - **[Accord.NET](http://accord-framework.net/)** — Scientific computing, computer vision, and ML framework for .NET.
 
-### C++
+=== "C++"
 
-- **[OpenNN](https://www.opennn.net/)** — Open-source C++ neural networks library.
-- **[Tesseract OCR](https://github.com/tesseract-ocr/tesseract)** — Mature open-source optical character recognition engine.
+    - **[OpenNN](https://www.opennn.net/)** — Open-source C++ neural networks library.
+    - **[Tesseract OCR](https://github.com/tesseract-ocr/tesseract)** — Mature open-source optical character recognition engine.
 
-### Java / JVM & Scala
+=== "Java / JVM & Scala"
 
-- **[DeepLearning4j](https://deeplearning4j.org/)** — Deep learning suite for the JVM ecosystem.
-- **[Polynote](https://polynote.org/)** — IDE-inspired polyglot notebook supporting Scala and Python.
-- **[Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/)** — Suite of natural language analysis tools written in Java.
-- **[tsml](https://github.com/uea-machine-learning/tsml)** — Java time-series machine learning toolkit.
+    - **[DeepLearning4j](https://deeplearning4j.org/)** — Deep learning suite for the JVM ecosystem.
+    - **[Polynote](https://polynote.org/)** — IDE-inspired polyglot notebook supporting Scala and Python.
+    - **[Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/)** — Suite of natural language analysis tools written in Java.
+    - **[tsml](https://github.com/uea-machine-learning/tsml)** — Java time-series machine learning toolkit.
 
-### JavaScript
+=== "JavaScript"
 
-- **[TensorFlow.js](https://www.tensorflow.org/js)** — Training and running ML models directly in the browser or Node.js.
+    - **[TensorFlow.js](https://www.tensorflow.org/js)** — Training and running ML models directly in the browser or Node.js.
 
-### Julia
+=== "Julia"
 
-- **[Flux](https://fluxml.ai/)** — Pure-Julia differentiable deep learning library.
-- **[Knet](https://github.com/denizyuret/Knet.jl)** — Koç University deep learning framework for Julia.
-- **[TextAnalysis](https://github.com/JuliaText/TextAnalysis.jl)** — Julia toolkit for text processing and NLP.
+    - **[Flux](https://fluxml.ai/)** — Pure-Julia differentiable deep learning library.
+    - **[Knet](https://github.com/denizyuret/Knet.jl)** — Koç University deep learning framework for Julia.
+    - **[TextAnalysis](https://github.com/JuliaText/TextAnalysis.jl)** — Julia toolkit for text processing and NLP.
 
-### R
+=== "R"
 
-- **[caret](https://topepo.github.io/caret/index.html)** — Classic unified interface for classification and regression training.
-- **[e1071](https://cran.r-project.org/web/packages/e1071/index.html)** — SVMs, naive Bayes, and statistical utilities in R.
-- **[randomForest](https://cran.r-project.org/web/packages/randomForest/index.html)** — R implementation of Breiman's random forest algorithm.
-- **[Tidyverse](https://www.tidyverse.org/)** — Cohesive collection of R packages for data science workflows.
+    - **[caret](https://topepo.github.io/caret/index.html)** — Classic unified interface for classification and regression training.
+    - **[e1071](https://cran.r-project.org/web/packages/e1071/index.html)** — SVMs, naive Bayes, and statistical utilities in R.
+    - **[randomForest](https://cran.r-project.org/web/packages/randomForest/index.html)** — R implementation of Breiman's random forest algorithm.
+    - **[Tidyverse](https://www.tidyverse.org/)** — Cohesive collection of R packages for data science workflows.
 
-### Swift / Apple
+=== "Swift / Apple"
 
-- **[Apple Core ML](https://developer.apple.com/documentation/coreml)** — On-device ML inference framework for iOS, macOS, and visionOS.
+    - **[Apple Core ML](https://developer.apple.com/documentation/coreml)** — On-device ML inference framework for iOS, macOS, and visionOS.
 
 ---
 
