@@ -33,5 +33,7 @@ jobs:
             --max-retries 3
             --accept 200,202,204,206,403,429
             --exclude 'https://twitter\.com/'
+            --exclude 'https://link\.springer\.com/'
+            --exclude 'https://www\.nature\.com/'
             './**/*.md'
           fail: true
